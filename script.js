@@ -10,7 +10,7 @@ function applyTheme(theme) {
   themeToggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
   document.querySelector('meta[name="theme-color"]').setAttribute(
     "content",
-    isLight ? "#f8fafc" : "#0f172a"
+    isLight ? "#f2efe6" : "#171915"
   );
 }
 
