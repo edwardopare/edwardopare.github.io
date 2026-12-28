@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Facebook ad spend | Edward Opare Yeboah</title>
+    <meta name="description" content="Case study: finding which of 11 Facebook campaigns to stop funding, using cost per click." />
+    <link rel="canonical" href="https://edwardopare.github.io/work/facebook-ads.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Facebook ad spend | Edward Opare Yeboah" />
+    <meta property="og:description" content="Case study: finding which of 11 Facebook campaigns to stop funding, using cost per click." />
+    <meta property="og:url" content="https://edwardopare.github.io/work/facebook-ads.html" />
+    <meta property="og:image" content="https://edwardopare.github.io/assets/social-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("portfolio-theme"); } catch (e) {}
+        document.documentElement.dataset.theme =
+          t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600..700&family=Hanken+Grotesk:wght@400..600&display=swap" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href="../">Edward Opare Yeboah</a>
+        <nav class="nav" aria-label="Main">
+          <a href="../#work">Work</a>
+          <a href="../#experience">Experience</a>
+          <a href="../#skills">Skills</a>
+          <a href="../#contact">Contact</a>
+        </nav>
+        <button class="theme" type="button" aria-label="Switch theme">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8a8.5 8.5 0 1 0 11.4 11.4z" /></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <article class="wrap">
+        <header class="case-head">
+          <a href="../#work">Back to all work</a>
+          <h1>Facebook ad spend</h1>
+          <p class="lede">Global Shala was running 11 Facebook campaigns for its Superhero U event, and costs were climbing. Which ones should stop?</p>
+          <dl class="meta">
+            <div><dt>Type</dt><dd>Marketing analysis</dd></div>
+            <div><dt>Built with</dt><dd>Power BI, Excel</dd></div>
+            <div><dt>Source</dt><dd><a href="https://github.com/edwardopare/Global-Shala-Facebook-Ads-Analysis">View on GitHub</a></dd></div>
+          </dl>
+        </header>
+        <div class="prose">
+<h2>The answer</h2>
+<p>Stop Campaigns 3 and 10. Together they used 14% of the budget and produced 2% of the clicks. Move that money to Campaign 8, which had the lowest cost per click.</p>
+          <div class="panel">
+          <p class="visual-title">Cost per click by campaign, in Indian rupees</p>
+          <ul class="bars">
+          <li class="hot"><span>Campaign 8</span><span class="track"><i style="--v: 0.048"></i><b>₹0.34</b></span></li>
+          <li><span>Campaign 2</span><span class="track"><i style="--v: 0.059"></i><b>₹0.42</b></span></li>
+          <li><span>Campaign 6</span><span class="track"><i style="--v: 0.095"></i><b>₹0.68</b></span></li>
+          <li><span>Campaign 7</span><span class="track"><i style="--v: 0.102"></i><b>₹0.73</b></span></li>
+          <li><span>Campaign 5</span><span class="track"><i style="--v: 0.181"></i><b>₹1.29</b></span></li>
+          <li><span>Campaign 1</span><span class="track"><i style="--v: 0.268"></i><b>₹1.92</b></span></li>
+          <li><span>Campaign 9</span><span class="track"><i style="--v: 0.507"></i><b>₹3.62</b></span></li>
+          <li><span>Campaign 11</span><span class="track"><i style="--v: 0.705"></i><b>₹5.04</b></span></li>
+          <li><span>Campaign 4</span><span class="track"><i style="--v: 0.756"></i><b>₹5.40</b></span></li>
+          <li class="hot"><span>Campaign 10</span><span class="track"><i style="--v: 0.990"></i><b>₹7.08</b></span></li>
+          <li class="hot"><span>Campaign 3</span><span class="track"><i style="--v: 1.000"></i><b>₹7.15</b></span></li>
+          </ul>
+          <p class="note">Total spend divided by total clicks. Highlighted: the best campaign and the two to stop.</p>
+          </div>
+<h2>What the data covered</h2>
+<p>The 11 campaigns spent ₹12,089 and earned 12,025 clicks from 289,860 impressions. I compared them by reach, clicks, cost and age group.</p>
+<h2>What else stood out</h2>
+<ul class="points">
+  <li>People aged 18 to 24 made 56% of all clicks, more than any other group.</li>
+  <li>With those aged 13 to 17 included, the share rises to 80%.</li>
+  <li>Campaign 2 had the most clicks (3,743) at ₹0.42 each, so it is also worth protecting.</li>
+</ul>
+<h2>Limits</h2>
+<p>A click is not a registration. Before moving a large budget, I would connect the ad data to event sign-ups and compare cost per registration.</p>
+        </div>
+        <nav class="next" aria-label="More case studies"><a href="../#work">All work</a><a href="pizza-sales.html">Next: Pizza sales performance</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>Edward Opare Yeboah, Greater Accra, Ghana</span>
+        <span><a href="https://github.com/edwardopare">GitHub</a><a href="https://www.linkedin.com/in/edward-opare-yeboah/">LinkedIn</a></span>
+      </div>
+    </footer>
+    <script src="../script.js"></script>
+  </body>
+</html>
